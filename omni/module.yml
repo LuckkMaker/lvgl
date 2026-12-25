@@ -1,0 +1,8 @@
+# LVGL module manifest for omni-embedded.
+# Mirrors zephyr/module.yml; omni uses build.cmake/build.kconfig/enable
+# instead of Zephyr's cmake-ext flag.
+name: lvgl
+build:
+  cmake: .
+  kconfig: Kconfig
+enable: LVGL

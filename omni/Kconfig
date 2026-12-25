@@ -1,0 +1,13 @@
+# LVGL module entry for omni-embedded (mirrors zephyr/Kconfig next to it).
+# Zephyr's glue defines LVGL in zephyr/modules/lvgl/Kconfig; omni keeps the
+# enable symbol here and then sources the upstream Kconfig at ../Kconfig.
+
+config LVGL
+    bool "LVGL graphics library"
+    default n
+    help
+      Enable the LVGL graphics library module.
+
+if LVGL
+rsource "../Kconfig"
+endif
